@@ -2812,9 +2812,9 @@ checksum = "439ee305def115ba05938db6eb1644ff94165c5ab5e9420d1c1bcedbba909391"
 
 [[package]]
 name = "powersync"
-version = "0.1.1"
+version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0ecc6dabe0499a1dbade3a94d75b01908afc0a8a8d825353966d6ecdbdc0eba8"
+checksum = "fcb043c4fdd36fb60f53e4d2611ee6b816eac9708b77bbd2ba2895d1a97fa7f8"
 dependencies = [
  "async-broadcast",
  "async-channel",
@@ -2862,13 +2862,12 @@ dependencies = [
 
 [[package]]
 name = "powersync_core"
-version = "0.5.3"
+version = "0.5.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ece156d9cf159803f4ddc99d66e4c0d386fb017200f338d9ec9f33f6aba2f1c2"
+checksum = "a8ac47e1a63d394296de45fed9b6840573f5d0a83dc355897d04019561a55b92"
 dependencies = [
  "bytes",
  "const_format",
- "futures-lite",
  "num-derive 0.3.3",
  "num-traits",
  "powersync_sqlite_nostd",
@@ -2882,9 +2881,9 @@ dependencies = [
 
 [[package]]
 name = "powersync_sqlite_nostd"
-version = "0.5.3"
+version = "0.5.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "032b5f2d573a901f6e7bb83b3e3cfa47ab9196fed1f2e32c11ae059e504d9eb3"
+checksum = "fafde7843829cfa538f62e4bd9c35367d08cb3ac5ea214cbe9671fcef0c13db9"
 dependencies = [
  "bindgen",
  "num-derive 0.4.2",
@@ -4085,9 +4084,9 @@ dependencies = [
 
 [[package]]
 name = "tauri-plugin-powersync"
-version = "0.1.1"
+version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "00a687e52b85adf7cb95404a5f1dab76e7147b7dc352654af7cdb0132bc31842"
+checksum = "42fc484fad4e59f1f10c0602f118843990b60a4941912b82fa5643961a50c4a1"
 dependencies = [
  "powersync",
  "reqwest",
